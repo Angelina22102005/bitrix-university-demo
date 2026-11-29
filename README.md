@@ -1,3 +1,1 @@
-# My awesome project
-
-hellow!
+Ангелина Любанская
